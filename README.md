@@ -10,6 +10,7 @@
 | --- | --- | --- | --- |
 | AERENNE Fashion | 时装品牌概念站 | 冷峻编辑感、结构主义排版、沉浸式滚动叙事 | [打开网站](https://cudeilo67ka.github.io/web-design-lab/aerenne-fashion/) |
 | NULLFIELD | 浏览器空间记忆概念站 | 暗色单色场域、空间层级、克制的交互叙事 | [打开网站](https://cudeilo67ka.github.io/web-design-lab/nullfield/) |
+| AURELITH | 建筑摄影研究概念站 | 粗野主义混凝土、黑白影像、展览式版式与留白 | 待 GitHub Pages 发布 |
 
 ## AERENNE Fashion
 
@@ -23,7 +24,6 @@ AERENNE 是一个虚构独立时装屋的概念网站。页面围绕服装结构
 - 基于滚动进度的横向章节
 - 带加载、空状态和错误状态的 Archive 对话框
 - 带校验、提交反馈和本地状态保存的订阅表单演示
-- `prefers-reduced-motion` 动效降级支持
 
 > 本项目为前端概念展示。品牌、产品、档案及订阅交互均为演示内容，未连接真实商业服务。
 
@@ -37,10 +37,23 @@ NULLFIELD 是一个虚构的浏览器原生空间记忆层概念网站。它把�
 - 可展开的索引模式与坐标配置
 - 支持悬停和键盘聚焦的 Archive 路径追踪
 - 响应式桌面与移动端场域布局
-- `prefers-reduced-motion` 动效降级支持
 
 > 本项目为前端概念展示。NULLFIELD 的产品、访问申请与空间记忆能力均为演示内容，未连接真实服务。
 
+## AURELITH
+
+AURELITH 是一个以粗野主义建筑摄影为主题的单页展览式概念站。页面以混凝土、阴影、尺度和时间为叙事线索，通过高对比建筑影像、错位标题、大面积留白和展览索引组织完整的浏览体验。
+
+主要体验包括：
+
+- `AURELITH` 展览式开场与沉浸式 Hero 影像
+- 可展开的 Index 导航，可跳转至作品、海报间奏和档案笔记
+- 四组可切换的建筑作品条目与元数据展示
+- 材料研究、连续摄影板和 Poster interlude 章节
+- 鼠标指针驱动的 Hero 轻微位移反馈
+- 响应式桌面、平板与移动端版式
+
+> 本项目为前端概念展示。建筑项目、摄影档案及相关人物均为虚构演示内容，未连接真实档案或商业服务。
 ## 技术栈
 
 - React 19
@@ -49,7 +62,6 @@ NULLFIELD 是一个虚构的浏览器原生空间记忆层概念网站。它把�
 - Framer Motion
 - Lucide React
 - Fontsource
-- GitHub Actions / GitHub Pages
 
 ## 后续
 

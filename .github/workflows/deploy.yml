@@ -29,12 +29,17 @@ jobs:
         working-directory: nullfield
       - run: npm run build
         working-directory: nullfield
+      - run: npm ci
+        working-directory: aurelith
+      - run: npm run build
+        working-directory: aurelith
       - name: Assemble site
         shell: bash
         run: |
-          mkdir -p _site/aerenne-fashion _site/nullfield
+          mkdir -p _site/aerenne-fashion _site/nullfield _site/aurelith
           cp -R dist/. _site/aerenne-fashion/
           cp -R nullfield/dist/. _site/nullfield/
+          cp -R aurelith/dist/. _site/aurelith/
       - uses: actions/configure-pages@v5
         with:
           enablement: true
