@@ -8,9 +8,9 @@
 
 | 项目 | 类型 | 视觉方向 | 在线预览 |
 | --- | --- | --- | --- |
+| AURELITH | 建筑摄影研究概念站 | 粗野主义混凝土、黑白影像、展览式版式与留白 | [打开网站](https://cudeilo67ka.github.io/web-design-lab/aurelith/) |
 | AERENNE Fashion | 时装品牌概念站 | 冷峻编辑感、结构主义排版、沉浸式滚动叙事 | [打开网站](https://cudeilo67ka.github.io/web-design-lab/aerenne-fashion/) |
 | NULLFIELD | 浏览器空间记忆概念站 | 暗色单色场域、空间层级、克制的交互叙事 | [打开网站](https://cudeilo67ka.github.io/web-design-lab/nullfield/) |
-| AURELITH | 建筑摄影研究概念站 | 粗野主义混凝土、黑白影像、展览式版式与留白 | [打开网站](https://cudeilo67ka.github.io/web-design-lab/aurelith/) |
 
 ## AERENNE Fashion
 
