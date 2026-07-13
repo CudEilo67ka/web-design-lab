@@ -8,7 +8,8 @@
 
 | 项目 | 类型 | 视觉方向 | 在线预览 |
 | --- | --- | --- | --- |
-| AERENNE Fashion | 时装品牌概念站 | 冷峻编辑感、结构主义排版、沉浸式滚动叙事 | [打开网站](https://cudeilo67ka.github.io/web-design-lab/) |
+| AERENNE Fashion | 时装品牌概念站 | 冷峻编辑感、结构主义排版、沉浸式滚动叙事 | [打开网站](https://cudeilo67ka.github.io/web-design-lab/aerenne-fashion/) |
+| NULLFIELD | 浏览器空间记忆概念站 | 暗色单色场域、空间层级、克制的交互叙事 | [打开网站](https://cudeilo67ka.github.io/web-design-lab/nullfield/) |
 
 ## AERENNE Fashion
 
@@ -25,6 +26,20 @@ AERENNE 是一个虚构独立时装屋的概念网站。页面围绕服装结构
 - `prefers-reduced-motion` 动效降级支持
 
 > 本项目为前端概念展示。品牌、产品、档案及订阅交互均为演示内容，未连接真实商业服务。
+
+## NULLFIELD
+
+NULLFIELD 是一个虚构的浏览器原生空间记忆层概念网站。它把浏览器工作中的标签页、参考资料、片段与想法理解为一个可以返回的空间，而不只是历史记录中的地址。
+
+主要体验包括：
+
+- 基于指针移动的空间深度层变化
+- 可展开的索引模式与坐标配置
+- 支持悬停和键盘聚焦的 Archive 路径追踪
+- 响应式桌面与移动端场域布局
+- `prefers-reduced-motion` 动效降级支持
+
+> 本项目为前端概念展示。NULLFIELD 的产品、访问申请与空间记忆能力均为演示内容，未连接真实服务。
 
 ## 技术栈
 

@@ -25,12 +25,22 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      - run: npm ci
+        working-directory: nullfield
+      - run: npm run build
+        working-directory: nullfield
+      - name: Assemble site
+        shell: bash
+        run: |
+          mkdir -p _site/aerenne-fashion _site/nullfield
+          cp -R dist/. _site/aerenne-fashion/
+          cp -R nullfield/dist/. _site/nullfield/
       - uses: actions/configure-pages@v5
         with:
           enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: _site
   deploy:
     environment:
       name: github-pages
