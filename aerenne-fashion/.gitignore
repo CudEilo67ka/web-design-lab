@@ -1,0 +1,12 @@
+node_modules
+dist
+.vite
+playwright-report
+test-results
+tmp
+DESIGN.md
+PRODUCT.md
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+*.log

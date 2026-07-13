@@ -23,8 +23,14 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: |
+            aerenne-fashion/package-lock.json
+            nullfield/package-lock.json
+            aurelith/package-lock.json
       - run: npm ci
+        working-directory: aerenne-fashion
       - run: npm run build
+        working-directory: aerenne-fashion
       - run: npm ci
         working-directory: nullfield
       - run: npm run build
@@ -37,7 +43,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p _site/aerenne-fashion _site/nullfield _site/aurelith
-          cp -R dist/. _site/aerenne-fashion/
+          cp -R aerenne-fashion/dist/. _site/aerenne-fashion/
           cp -R nullfield/dist/. _site/nullfield/
           cp -R aurelith/dist/. _site/aurelith/
       - uses: actions/configure-pages@v5

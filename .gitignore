@@ -1,12 +1,15 @@
-node_modules
-dist
-.vite
-playwright-report
-test-results
-tmp
+node_modules/
+dist/
+.vite/
+playwright-report/
+test-results/
+tmp/
 DESIGN.md
 PRODUCT.md
 *.tsbuildinfo
 vite.config.js
 vite.config.d.ts
 *.log
+
+# Keep project-specific GitHub metadata out of the monorepo.
+*/.github/
